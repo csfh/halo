@@ -1,3 +1,7 @@
 __pycache__/
 /.claude/
 /tools/preview.png
+/.worktrees/
+.env
+*.pem
+*.key
